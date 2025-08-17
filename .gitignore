@@ -1,0 +1,78 @@
+############################################
+# .NET
+############################################
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Others
+*.swp
+*.bak
+*.tmp
+*.temp
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Entity Framework Migrations snapshots
+Migrations/
+
+# Publish
+publish/
+out/
+
+############################################
+# React (Node.js)
+############################################
+# dependencies
+node_modules/
+bower_components/
+
+# testing
+coverage/
+
+# production
+build/
+dist/
+
+# misc
+.DS_Store
+Thumbs.db
+
+# local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+
+############################################
+# System files
+############################################
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
