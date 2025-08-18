@@ -39,7 +39,7 @@ O sistema é composto por dois microserviços e um banco de dados:
 ## 📂 Estrutura do Projeto
 
 ```
-/sua-solution
+/InsurancePlatform
   /PropostaService
      Dockerfile
      ...
