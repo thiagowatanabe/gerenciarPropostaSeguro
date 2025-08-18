@@ -68,7 +68,7 @@ O sistema é composto por dois microserviços e um banco de dados:
 
 ```bash
 git clone https://github.com/thiagowatanabe/InsurancePlatform.git
-cd sistema-seguros
+cd InsurancePlatform
 ```
 
 ### 2. Subir os contêineres
