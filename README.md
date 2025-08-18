@@ -67,7 +67,7 @@ O sistema é composto por dois microserviços e um banco de dados:
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/sistema-seguros.git
+git clone [https://github.com/seu-usuario/sistema-seguros.git](https://github.com/thiagowatanabe/InsurancePlatform.git)
 cd sistema-seguros
 ```
 
