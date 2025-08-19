@@ -25,6 +25,13 @@ var app = builder.Build();
 app.UseSwagger();
 app.UseSwaggerUI();
 
+// Executa migrations automaticamente ao iniciar
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<PropostaDbContext>();
+    db.Database.Migrate();
+}
+
 app.MapControllers();
 
 app.Run();
