@@ -39,7 +39,7 @@ O sistema é composto por dois microserviços e um banco de dados:
 ## 📂 Estrutura do Projeto
 
 ```
-/sua-solution
+/InsurancePlatform
   /PropostaService
      Dockerfile
      ...
@@ -67,8 +67,8 @@ O sistema é composto por dois microserviços e um banco de dados:
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/sistema-seguros.git
-cd sistema-seguros
+git clone https://github.com/thiagowatanabe/InsurancePlatform.git
+cd InsurancePlatform
 ```
 
 ### 2. Subir os contêineres
